@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="50%" stop-color="#4338ca" />
+      <stop offset="100%" stop-color="#5a4bda" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="15%" r="45%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="90%" r="45%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="240" fill="url(#bgGrad)" />
+  <rect width="1200" height="240" fill="url(#glow1)" />
+  <rect width="1200" height="240" fill="url(#glow2)" />
+  <path d="M0,190 C280,140 520,230 820,170 C1000,135 1110,160 1200,145 L1200,240 L0,240 Z" fill="#ffffff" fill-opacity="0.06" />
+  <path d="M0,215 C320,175 640,245 960,195 C1080,178 1150,190 1200,185 L1200,240 L0,240 Z" fill="#ffffff" fill-opacity="0.05" />
+</svg>
